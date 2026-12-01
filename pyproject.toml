@@ -20,7 +20,7 @@ classifiers = [
 
 [tool.poetry.dependencies]
 python = "^3.10.0"
-click = "8.5.0"
+click = "8.5.1"
 
 [tool.poetry.dev-dependencies]
 autopep8 = "2.3.2"
